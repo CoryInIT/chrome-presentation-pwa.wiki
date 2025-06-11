@@ -1,1 +1,1 @@
-Welcome to the chrome-presentation-pwa wiki!
+This is a small PWA built for ChromeOS devices to use the Google Workspace managed kiosk mode to auto launch a URL pointed to this app hosted on any https server.  The app looks for a Google Sheet which is published as a single page CSV which contains a device_id and presentation_url.  Then based on the device_id it will load the published Google Slides presentation and play it full screen on the device.  There is a timer of 15 minutes to check for changes to the URL in the CSV.
