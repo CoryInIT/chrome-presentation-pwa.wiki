@@ -137,7 +137,7 @@ The PWA is designed to fetch data from a CSV file. You can easily use a Google S
 4.  **Copy the URL** that is provided. This is your CSV URL. It will look something like: `https://docs.google.com/spreadsheets/d/e/2PACX-1vR.../pub?gid=0&single=true&output=csv`
 
 
-The CSV must be in the following format:
+The CSV must include both 'device_id' and 'presentation_url' (case sensitive), but can contain other columns as needed, shown below:
 
 ```bash
 device_id,serial_number,building,type,location,presentation_url,notes
