@@ -136,6 +136,14 @@ The PWA is designed to fetch data from a CSV file. You can easily use a Google S
       * Confirm by clicking **"OK"**.
 4.  **Copy the URL** that is provided. This is your CSV URL. It will look something like: `https://docs.google.com/spreadsheets/d/e/2PACX-1vR.../pub?gid=0&single=true&output=csv`
 
+
+The CSV must be in the following format:
+
+```bash
+device_id,serial_number,building,type,location,presentation_url,notes
+GIPS3782871517,5CD3294B1L,BuildingName,General,IT Office,https://docs.google.com/presentation/d/e/2PACX-1vQh4kABaQQDB5M86rstdnncaHLrmz7bo4frZb9u1uijznHCKDDBt4bbMvGUh/pubembed?rm=minimal&start=true&loop=true&delayms=10000,Test Chromebook
+```
+
 -----
 
 ### Step 5: Modify `app.js` (CSV URL)
