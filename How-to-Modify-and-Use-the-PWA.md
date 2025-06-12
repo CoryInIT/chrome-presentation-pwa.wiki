@@ -1,3 +1,11 @@
+## Simple Use
+Simply add a Chrome App with the address https://coryinit.github.io/chrome-presentation-pwa/?sheetID=<YOUR PUBLISHED AS A CSV SHEET ID>
+With the sheetID in the format: 2PACX-1vTkKXXXXXXXXXXXXXXX_JXXXXXXXXXXXXXXXXXXX_SJpXXXXXXXXXXXXXXXXlo2nSi
+
+However I make no warranty about the fitness of this for your use case, nor do I guarantee I won't break this as I test and update things.  Therefore, please do the following
+
+## Fork and Use your own PWA.
+
 To download and modify the Chrome PWA from the provided GitHub repository, follow these steps. This guide will walk you through cloning the repository, updating the application's icons and name, and changing the URL for the CSV data source to a Google Sheet published as a CSV.
 
 ## How to Download and Modify a Chrome PWA for Web Hosting
