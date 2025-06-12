@@ -161,29 +161,7 @@ GIPS3782871517,5CDasd4B124,BuildingName,General,IT Office,https://docs.google.co
 
 -----
 
-### Step 5: Modify `app.js` (CSV URL)
-
-The `app.js` file contains the logic for fetching the CSV data.
-
-1.  **Open the `app.js` file** located in the root of your `chrome-presentation-pwa` directory using your text editor.
-
-2.  **Locate the `csvUrl` variable.** It should be near the top of the file:
-
-    ```javascript
-    const csvUrl = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vQIuH-gK3G0_h_gG7Y-yC-jE8m5G2fC2z_J0aX2u3zT9/pub?output=csv'; // Publicly accessible CSV URL
-    ```
-
-3.  **Replace the existing `csvUrl` value** with the Google Sheet CSV URL you copied in the previous step.
-
-    ```javascript
-    const csvUrl = 'YOUR_PUBLISHED_GOOGLE_SHEET_CSV_URL_HERE'; // Replace with your URL
-    ```
-
-4.  **Save the `app.js` file.**
-
------
-
-### Step 6: Test Your PWA (Optional but Recommended)
+### Step 5: Test Your PWA (Optional but Recommended)
 
 You can test your modified PWA locally using a simple web server or by loading it as an unpacked extension in Chrome.
 
@@ -211,7 +189,7 @@ You can test your modified PWA locally using a simple web server or by loading i
 
 -----
 
-### Step 7: Host Your PWA with GitHub Pages (or Any HTTPS Server)
+### Step 6: Host Your PWA with GitHub Pages (or Any HTTPS Server)
 
 To make your PWA publicly accessible, you'll need to host these files on a web server. **It's crucial that your hosting environment supports HTTPS** for your PWA to function correctly and be installable by users.
 
