@@ -1,7 +1,9 @@
 ## Simple Use
-Simply add a Chrome App with the address `https://coryinit.github.io/chrome-presentation-pwa/?sheetID=<YOUR PUBLISHED AS A CSV SHEET ID>`
+Simply add a Chrome App with the address 
+`https://coryinit.github.io/chrome-presentation-pwa/?sheetID=<YOUR PUBLISHED AS A CSV SHEET ID>`
 
-With the sheetID in the format: 2PACX-1vTkKXXXXXXXXXXXXXXX_JXXXXXXXXXXXXXXXXXXX_SJpXXXXXXXXXXXXXXXXlo2nSi
+With the sheetID in the format: 
+`2PACX-1vTkKXXXXXXXXXXXXXXX_JXXXXXXXXXXXXXXXXXXX_SJpXXXXXXXXXXXXXXXXlo2nSi`
 
 However I make no warranty about the fitness of this for your use case, nor do I guarantee I won't break this as I test and update things.  Therefore, please do the following
 
