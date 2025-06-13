@@ -7,7 +7,7 @@ With the Google sheetID in the format:
 
 `2PACX-1vTkKXXXXXXXXXXXXXXX_JXXXXXXXXXXXXXXXXXXX_SJpXXXXXXXXXXXXXXXXlo2nSi`
 
-Then see below for how to format your CSV and publish your presentations for this to work correctly.
+Then see the section below for how to format your CSV and publish your presentations for this to work correctly.
 
 However I make no warranty about the fitness of this for your use case, nor do I guarantee I won't break this as I test and update things.  Therefore, please do the following
 
