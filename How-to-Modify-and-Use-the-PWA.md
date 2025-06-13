@@ -1,9 +1,9 @@
 ## Simple Use
 Simply add a Chrome App as a Kiosk and set it to automatically launch with the address
 
-`https://coryinit.github.io/chrome-presentation-pwa/?sheetID=<YOUR PUBLISHED AS A CSV SHEET ID>`
+`https://coryinit.github.io/chrome-presentation-pwa/?sheetID=<YOUR PUBLISHED AS A CSV GOOGLE SHEET ID>`
 
-With the sheetID in the format: 
+With the Google sheetID in the format: 
 
 `2PACX-1vTkKXXXXXXXXXXXXXXX_JXXXXXXXXXXXXXXXXXXX_SJpXXXXXXXXXXXXXXXXlo2nSi`
 
@@ -156,8 +156,11 @@ The CSV must include both 'device_id' and 'presentation_url' (case sensitive), b
 
 ```bash
 device_id,serial_number,building,type,location,presentation_url,notes
-GIPS3782871517,5CDasd4B124,BuildingName,General,IT Office,https://docs.google.com/presentation/d/e/2PACX-1vQh4kABaQQDB5M86rstdnncaHLrmz7bo4frZb9u1uijznHCKDDBt4bbMvGUh/pubembed?rm=minimal&start=true&loop=true&delayms=10000,Test Chromebook
+GIPS3782812317,5CDasd4B124,BuildingName,General,IT Office,https://docs.google.com/presentation/d/e/2PACX-1vQh4kABaQQDB5M86rstdnncaHLrmz7bo4frZb9u1uijznHCKDDBt4bbMvGUh/pubembed?rm=minimal&start=true&loop=true&delayms=10000,Test Chromebook
+GIPS729123641,5Cssseeee1L,BuildingName,HumanResources,Joes Office,https://www.youtube.com/embed/9PJ2SHm0UYk?rel=0&autoplay=1&loop=1&playlist=9PJ2SHm0UYk,Test Chromebook
 ```
+#### Note:
+Presentation URLs are for Google Slides Presentations and Youtube Links.  Use the Share -> Embed code from Youtube to generate the URL.  I removed the 'si' tracking tag, but I think you can use it.  You have to put the videoID as the playlistID to loop a video as Youtube loops playlists, not individual videos.
 
 -----
 
